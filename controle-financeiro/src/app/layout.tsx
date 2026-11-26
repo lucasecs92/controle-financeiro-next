@@ -21,6 +21,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR" className={afacad.variable}>
+      <head>
+        <Script
+          src="https://embeds.iubenda.com/widgets/269b2627-3817-4885-b0db-07fb62eda524.js"
+          strategy="beforeInteractive"
+        />
+      </head>
       <body>
         {children}
         <Script

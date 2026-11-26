@@ -230,7 +230,7 @@ export default function RegisterModal({
                   onChange={(e) => setTermsAccepted(e.target.checked)}
                 />
                 <span>
-                  Li e aceito os <a href="/termos">Termos de Uso</a>.
+                  Li e aceito os <a href="/terms">Termos de Uso</a>.
                 </span>
               </section>
 

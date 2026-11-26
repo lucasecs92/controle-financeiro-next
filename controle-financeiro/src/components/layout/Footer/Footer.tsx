@@ -14,10 +14,10 @@ export default function Footer() {
             <Link href="/terms">Termos de Uso</Link>
           </li>
           <li>
-            <Link href="/privacy">Politica de Privacidade</Link>
+            <Link href="/privacy">Política de Privacidade</Link>
           </li>
           <li>
-            <Link href="/cookies">Politica de Cookies</Link>
+            <Link href="/cookies">Política de Cookies</Link>
           </li>
         </ul>
       </section>
