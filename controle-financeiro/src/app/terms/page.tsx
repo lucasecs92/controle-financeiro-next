@@ -28,8 +28,8 @@ export default function TermsPage() {
             Seja Bem-Vindo ao site do Controle Financeiro. Antes de explorar tudo o
             que temos a oferecer, e importante que voce entenda e concorde com
             algumas regras basicas que regem o uso do nosso site{" "}
-            <a href="http://ctrlfinanceiro.vercel.app/">
-              http://ctrlfinanceiro.vercel.app/
+            <a href="https://ctrlfinanceiro.vercel.app/">
+              https://ctrlfinanceiro.vercel.app/
             </a>
             {", e qualquer outro servico digital que nos oferecemos, como lojas e"}
             {" plataformas de e-commerce."}
