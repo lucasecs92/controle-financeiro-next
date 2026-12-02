@@ -26,9 +26,15 @@
     gap: 20px;
 }
 
-.footerLinks a {
+.footerLinks a,
+.footerLinks button {
+    border: 0;
+    padding: 0;
+    background: transparent;
+    font: inherit;
     text-decoration: none;
     color: $dark-text;
+    cursor: pointer;
     transition: color 0.3s ease;
     &:hover {
         color: $button-hover-darken;

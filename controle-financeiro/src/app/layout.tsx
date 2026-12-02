@@ -20,18 +20,21 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" className={afacad.variable}>
+    <html lang="pt-BR" className={afacad.variable} suppressHydrationWarning>
       <head>
         <script
+          suppressHydrationWarning
           dangerouslySetInnerHTML={{
             __html: `
               window._iub = window._iub || [];
               window._iub.csConfiguration = window._iub.csConfiguration || {};
               window._iub.csConfiguration.lang = "pt";
+              window._iub.csConfiguration.cookiePolicyId = "32595477";
               window._iub.csConfiguration.banner = Object.assign(
                 {},
                 window._iub.csConfiguration.banner || {},
                 {
+                  position: "float-bottom-center",
                   acceptButtonDisplay: true,
                   customizeButtonDisplay: true,
                   rejectButtonDisplay: true,
@@ -45,16 +48,12 @@ export default function RootLayout({
           }}
         />
         <Script
-          src="https://embeds.iubenda.com/widgets/269b2627-3817-4885-b0db-07fb62eda524.js"
+          src="https://cdn.iubenda.com/cs/iubenda_cs.js"
           strategy="beforeInteractive"
         />
       </head>
       <body>
         {children}
-        <Script
-          src="https://cdn.iubenda.com/iubenda.js"
-          strategy="lazyOnload"
-        />
       </body>
     </html>
   );
