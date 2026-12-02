@@ -22,6 +22,28 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" className={afacad.variable}>
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window._iub = window._iub || [];
+              window._iub.csConfiguration = window._iub.csConfiguration || {};
+              window._iub.csConfiguration.lang = "pt";
+              window._iub.csConfiguration.banner = Object.assign(
+                {},
+                window._iub.csConfiguration.banner || {},
+                {
+                  acceptButtonDisplay: true,
+                  customizeButtonDisplay: true,
+                  rejectButtonDisplay: true,
+                  closeButtonRejects: true,
+                  acceptButtonCaption: "Aceitar",
+                  customizeButtonCaption: "Personalizar",
+                  rejectButtonCaption: "Recusar"
+                }
+              );
+            `,
+          }}
+        />
         <Script
           src="https://embeds.iubenda.com/widgets/269b2627-3817-4885-b0db-07fb62eda524.js"
           strategy="beforeInteractive"
